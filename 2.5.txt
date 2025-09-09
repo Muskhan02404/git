@@ -1,0 +1,26 @@
+<?php
+echo "----------sorting---------";
+$vehicles=array("car","bus","bmw","toyoto");
+$len=count($vehicles);
+for($i=0;$i<=$len;$i++){
+    echo $vehicles[$i]."<br>";
+}
+sort($vehicles);
+echo"ascending order<br>";
+print_r($vehicles);
+rsort($vehicles);
+echo"descending order<br>";
+print_r($vehicles);
+echo "------------associate=======<br>";
+$student=array("name"=>"musu","tkno"=>"33");
+
+echo "<h1>asort</h1>";
+asort($student);
+print_r($student);
+echo"ksort";
+ksort($student);
+print_r($student);
+echo "arsort";
+arsort($student);
+print_r($student);
+?>
